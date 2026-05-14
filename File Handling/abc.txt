@@ -1,0 +1,4 @@
+File in writing mode:-
+This text was added in writing mode.
+File in append mode:- 
+Text added in append mode.
